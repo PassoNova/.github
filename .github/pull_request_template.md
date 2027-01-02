@@ -16,7 +16,8 @@
      A short clip when the change is motion or a sequence of steps (a GIF is enough when it is silent).
      A video with its sound when the change is sound: a GIF carries none.
      One line under each: what it shows, and how it was taken (which check, which browser or device).
-     No real emails, codes, keys or customer data in a picture: test data only.
+     No real emails, codes, keys, names, voices or customer data in any picture, clip or video, or in its sound:
+     test data only.
      Nothing to see (a workflow, a refactor, a test)? Say so in one line, and show the check's output instead. -->
 
 ## Checked
